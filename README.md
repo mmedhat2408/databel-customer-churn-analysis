@@ -2,7 +2,9 @@
 
 An interactive one-page Power BI dashboard that shows **who is leaving Databel, a telecom provider, why they leave, and how much monthly revenue goes with them**.
 
-![Dashboard](images/dashboard.png)
+![Dashboard] 
+<img width="2214" height="1914" alt="dashboard" src="https://github.com/user-attachments/assets/5a21a370-fde0-4536-816d-e618c4350e6e" />
+
 
 ## Business questions
 - What is the overall churn rate, and how much monthly revenue was lost to it?
@@ -98,7 +100,8 @@ in
 ```
 
 ## Data model
-![Star schema](images/star_schema.png)
+<img width="822" height="492" alt="star_schema" src="https://github.com/user-attachments/assets/b9a153f1-8d6f-4fbc-b2b3-64e7ca1546f7" />
+
 
 A star schema with one fact table and three dimensions.
 
